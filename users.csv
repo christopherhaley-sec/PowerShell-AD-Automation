@@ -1,0 +1,4 @@
+FirstName,LastName,Username,Department,JobTitle,OUPath
+Alex,Mercer,amercer,IT,Systems Administrator,"OU=IT,DC=haley-corp,DC=local"
+Sarah,Connor,sconnor,HR,HR Specialist,"OU=HR,DC=haley-corp,DC=local"
+Michael,Scott,mscott,Sales,Regional Manager,"OU=Sales,DC=haley-corp,DC=local"
